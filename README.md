@@ -1,6 +1,13 @@
-# roundGauge — CAN dashboard on ESP32-S3
+# roundGauge — CAN dashboard on ESP32-S3 - versão adaptada para portugues BR - com CAN fueltech
 
-**English** | [Русский](README_ru.md)
+## atenção. projeto em desenvolvimento
+
+> status atual, ajustes gerais para compilação, ajustes de bibliotecas e versões, tradução de alguns topicos.
+> em desenvolvimento, ajustes para conexão no protocolo da fueltech, em teste FT-470
+
+## abaixo README original do projeto base.
+
+**English** 
 
 [![Platform](https://img.shields.io/badge/platform-ESP32--S3-blue)](https://www.espressif.com/en/products/socs/esp32-s3)
 [![Framework](https://img.shields.io/badge/framework-ESP--IDF%20v6.0-red)](https://github.com/espressif/esp-idf)
